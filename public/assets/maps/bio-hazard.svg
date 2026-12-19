@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#031009"/><stop offset="70%" stop-color="#0d2b1b"/><stop offset="100%" stop-color="#4ade80" stop-opacity=".4"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="320" cy="175" r="72" fill="#facc15" opacity=".55"/>
+  <g fill="#081a10" stroke="#4ade80" stroke-opacity=".55">
+    <path d="M0 245V130l60-15 35 45v85z"/><path d="M640 245V110l-70 25-30 55v55z"/>
+    <rect x="135" y="160" width="44" height="85"/><rect x="465" y="150" width="48" height="95"/>
+  </g>
+  <path d="M0 245h640v115H0z" fill="#05130b"/>
+  <g stroke="#4ade80" stroke-width="1.5" opacity=".7">
+    <path d="M320 215L0 360M320 215L180 360M320 215L320 360M320 215L460 360M320 215L640 360"/>
+    <path d="M0 272h640M0 302h640M0 334h640" stroke="#facc15" opacity=".55"/>
+  </g>
+  <text x="20" y="34" fill="#dcfce7" font-family="system-ui,sans-serif" font-size="18" font-weight="800" letter-spacing="2">BIO-HAZARD ZONE</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#090418"/><stop offset="65%" stop-color="#2c0c40"/><stop offset="100%" stop-color="#ff2a85" stop-opacity=".45"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <polygon points="320,62 392,235 248,235" fill="#130829" stroke="#ff2a85" stroke-width="2"/>
+  <circle cx="320" cy="145" r="24" fill="#38bdf8" opacity=".8"/>
+  <g fill="#0e0621" stroke="#8b5cf6" stroke-opacity=".6">
+    <rect x="40" y="75" width="72" height="170"/><rect x="132" y="115" width="46" height="130"/>
+    <rect x="462" y="115" width="46" height="130"/><rect x="528" y="65" width="72" height="180"/>
+  </g>
+  <path d="M0 245h640v115H0z" fill="#0b0518"/>
+  <g stroke="#e879f9" stroke-width="1.5" opacity=".75">
+    <path d="M320 210L0 360M320 210L160 360M320 210L320 360M320 210L480 360M320 210L640 360"/>
+    <path d="M0 272h640M0 306h640"/>
+  </g>
+  <text x="20" y="34" fill="#fae8ff" font-family="system-ui,sans-serif" font-size="18" font-weight="800" letter-spacing="2">CYBER CITADEL</text>
+</svg>

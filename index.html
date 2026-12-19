@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/; connect-src 'self' https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self';"
+    />
+    <title>GestureCraft 3D</title>
+    <meta
+      name="description"
+      content="3-game gesture-controlled WebGL arcade hub powered by Three.js, Web Audio API synthesis, and strictly local MediaPipe Hands tracking with mouse and keyboard fallback."
+    />
+  </head>
+  <body class="bg-[#070B14] text-slate-100 antialiased overflow-hidden select-none">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

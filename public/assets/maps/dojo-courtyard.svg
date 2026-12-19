@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b040c"/><stop offset="100%" stop-color="#350c1d"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="320" cy="140" r="66" fill="#f43f5e" opacity=".75"/>
+  <g fill="#19070f" stroke="#fbbf24" stroke-width="2">
+    <rect x="190" y="135" width="260" height="16"/><rect x="218" y="151" width="16" height="94"/><rect x="406" y="151" width="16" height="94"/>
+  </g>
+  <path d="M0 245h640v115H0z" fill="#11050c"/>
+  <polygon points="150,245 270,360 95,360" fill="#ff1f4b" opacity=".28"/>
+  <text x="20" y="34" fill="#ffe4e6" font-family="system-ui,sans-serif" font-size="18" font-weight="800" letter-spacing="2">DOJO COURTYARD</text>
+</svg>

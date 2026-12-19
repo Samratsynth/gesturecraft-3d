@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#060918"/><stop offset="65%" stop-color="#201142"/><stop offset="100%" stop-color="#00f5ff" stop-opacity=".35"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="320" cy="185" r="68" fill="#ffe366" opacity=".82"/>
+  <path d="M240 198h160M248 212h144M260 226h120" stroke="#201142" stroke-width="5"/>
+  <path d="M0 238h640v122H0z" fill="#060918"/>
+  <path d="M265 238L95 360h450L375 238z" fill="#0d132b" stroke="#00f5ff" stroke-width="2"/>
+  <path d="M320 238v122" stroke="#ff2a85" stroke-width="3" stroke-dasharray="14 10"/>
+  <g stroke="#00f5ff" stroke-width="1.2" opacity=".45">
+    <path d="M0 268h640M0 300h640M0 332h640"/>
+  </g>
+  <text x="20" y="34" fill="#e0f2fe" font-family="system-ui,sans-serif" font-size="18" font-weight="800" letter-spacing="2">NEON HIGHWAY</text>
+</svg>

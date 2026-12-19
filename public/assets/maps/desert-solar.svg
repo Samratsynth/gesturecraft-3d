@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1c080e"/><stop offset="60%" stop-color="#61221e"/><stop offset="100%" stop-color="#ffb347" stop-opacity=".65"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="320" cy="182" r="82" fill="#fde047" opacity=".82"/>
+  <path d="M0 240L110 155l85 60 55-20h140l55 20 85-60 110 85z" fill="#2c1115"/>
+  <path d="M0 240h640v120H0z" fill="#1a090d"/>
+  <path d="M270 240L100 360h440L370 240z" fill="#261015" stroke="#ffb347" stroke-width="2"/>
+  <path d="M320 240v120" stroke="#fde047" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="20" y="34" fill="#ffedd5" font-family="system-ui,sans-serif" font-size="18" font-weight="800" letter-spacing="2">DESERT SOLAR</text>
+</svg>

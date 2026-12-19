@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#050814"/><stop offset="65%" stop-color="#1e0b36"/><stop offset="100%" stop-color="#ff2a85" stop-opacity=".45"/></linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ff2a85"/><stop offset="100%" stop-color="#00f5ff"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="320" cy="180" r="78" fill="url(#sun)" opacity=".85"/>
+  <g fill="#0b1120" stroke="#00f5ff" stroke-opacity=".55">
+    <rect x="20" y="95" width="76" height="190"/><rect x="110" y="135" width="54" height="150"/>
+    <rect x="476" y="120" width="56" height="165"/><rect x="546" y="82" width="78" height="203"/>
+  </g>
+  <path d="M0 245h640v115H0z" fill="#070b14"/>
+  <g stroke="#00f5ff" stroke-width="1.5" opacity=".75">
+    <path d="M320 215L0 360M320 215L140 360M320 215L320 360M320 215L500 360M320 215L640 360"/>
+    <path d="M0 265h640M0 290h640M0 322h640" stroke="#ff2a85" opacity=".6"/>
+  </g>
+  <text x="20" y="34" fill="#eef6ff" font-family="system-ui,sans-serif" font-size="18" font-weight="800" letter-spacing="2">NEON CANYON</text>
+</svg>
